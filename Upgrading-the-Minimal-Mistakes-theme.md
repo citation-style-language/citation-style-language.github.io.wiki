@@ -17,28 +17,27 @@ _layouts
 |— splash.html  
 
 assets  
-|— css  
-   |— main.scss
+|— css/main.scss
 
 Gemfile
 
 ## Files for which we always keep our version:
 
 _data  
-|— navigaton.yml
+|— navigation.yml
 
 _layouts  
 |— home.html
 
 README.md
 
-## Files that are included in the theme but are unnecessary in citationstyes.org (they can be safely ignored):
+## Files that are included in the theme but are unnecessary in citationstyles.org (they can be safely ignored):
 
-Check the  [theme's docs](https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/) for the latest version of this list:  
+Check the [theme's docs](https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/) for the latest version of this list:  
 
 .editorconfig  
 .gitattributes  
-.github  
+/.github  
 /docs  
 /test  
 CHANGELOG.md  
