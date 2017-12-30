@@ -5,7 +5,10 @@ Recommended procedure:
 
 ## Files that require careful merging:
 
-_config.yml
+**_config.yml**  
+
+**package.json**  
+We modify the uglify npm script to include _csl.js in main.min.js
 
 _includes  
 |— footer.html  
